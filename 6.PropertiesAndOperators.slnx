@@ -1,0 +1,6 @@
+﻿<Solution>
+  <Project Path="01.Properties/01.Properties.csproj" />
+  <Project Path="02.Operators/02.Operators.csproj" />
+  <Project Path="03.Indexers/03.Indexers.csproj" />
+  <Project Path="HomeWork06/HomeWork06.csproj" />
+</Solution>
